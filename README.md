@@ -31,14 +31,6 @@ Designed for homelabs, home networks and Proxmox environments.
 - **PWA Support** — Installable web application for mobile and desktop.
 - **Secure Login** — Password-protected dashboard with persistent sessions.
 
-## 🖥️ Screenshots
-
-\<p align="center">   \<img src="docs/screenshots/clients.png" width="49%" alt="DHCP Clients">   \<img src="docs/screenshots/map.png" width="49%" alt="Network Map"> \</p>
-
-\<p align="center">   \<img src="docs/screenshots/firewall.png" width="49%" alt="Firewall">   \<img src="docs/screenshots/devices.png" width="49%" alt="Device Management"> \</p>
-
-\<p align="center">   \<img src="docs/screenshots/dashboard-light.png" width="98%" alt="Light Theme"> \</p>
-
 ## 🛠️ Technology Stack
 
 | Component       | Technology                      |
