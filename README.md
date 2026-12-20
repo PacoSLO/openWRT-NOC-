@@ -8,8 +8,10 @@ Designed for homelabs, home networks and Proxmox environments.
 
 ## 📸 Dashboard Preview
 
+## 📸 Dashboard Preview
+
 <p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/PacoSLO/openWRT-NOC-/main/dashboard.png](https://raw.githubusercontent.com/PacoSLO/openWRT-NOC-/main/dashboard.png)" alt="Network Hub Dashboard" width="900">
+  <img src="https://github.com/PacoSLO/openWRT-NOC-/raw/refs/heads/main/dashboard.png" alt="Network Hub Dashboard" width="900">
 </p>
 
 ## ✨ Features
