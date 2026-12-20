@@ -8,9 +8,9 @@ Designed for homelabs, home networks and Proxmox environments.
 
 ## 📸 Dashboard Preview
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="[https://raw.githubusercontent.com/PacoSLO/openWRT-NOC-/main/dashboard.png](https://raw.githubusercontent.com/PacoSLO/openWRT-NOC-/main/dashboard.png)" alt="Network Hub Dashboard" width="900">
-\</p>
+</p>
 
 ## ✨ Features
 
@@ -98,7 +98,7 @@ On first startup, a configuration file is automatically generated.
 **Default login password:**
 
 ```text
-noc1234
+/
 ```
 
 Change the default password immediately after logging in.
